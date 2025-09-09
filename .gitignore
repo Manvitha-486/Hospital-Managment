@@ -1,0 +1,14 @@
+# Ignore build folder
+build/
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore Visual Studio files (optional)
+*.vcxproj*
+*.sln
+*.user
+*.ipch
+*.opensdf
+*.sdf
